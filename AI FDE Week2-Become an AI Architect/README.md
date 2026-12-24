@@ -2,7 +2,7 @@
 
 My notes from Week 2 of the **AI FDE: The Forward Deployed Engineer & Agentic AI Architect** course.
 
-📒 [Full course notes on Notion](https://app.notion.com/p/AI-FDE-The-Forward-Deployed-Engineer-Agentic-AI-Architect-4246f6c2098380159d4df5abaea98e16)
+📒 [course notes on Notion](https://app.notion.com/p/AI-FDE-The-Forward-Deployed-Engineer-Agentic-AI-Architect-4246f6c2098380159d4df5abaea98e16)
 
 ## Progress
 
