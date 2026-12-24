@@ -1,4 +1,5 @@
 # AI FDE: The Forward Deployed Engineer & Agentic AI Architect
+🎓 [Course on Udemy](https://www.udemy.com/course/ai-fde-forward-deployed-engineer-agentic-ai-architect)
 
 My notes and practice labs from a 3-week course on building, evaluating and deploying AI agents.
 
@@ -87,3 +88,21 @@ LANGFUSE_BASE_URL=
 ```
 
 Never commit your keys. Add `.env` to `.gitignore`.
+
+# 👨‍💻 Implementer
+**Sara Ibrahim**  
+*AI | Machine Learning Engineer*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/sara-ibrahim-omran)  
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=flat&logo=gmail)](mailto:Saraomran433@gmail.com)
+
+---
+
+## 🌟 **Let's Connect!**
+I'm passionate about solving real-world problems with data and machine learning. Feel free to reach out for:
+- 💼 Job opportunities and collaborations
+- 📚 Technical discussions and knowledge sharing
+- 🚀 Project ideas and innovative solutions
+
+**⭐ If you find any project interesting or helpful, please give it a star!**
+
