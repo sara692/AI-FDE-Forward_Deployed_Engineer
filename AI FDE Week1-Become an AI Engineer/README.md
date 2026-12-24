@@ -130,7 +130,7 @@ Storing each weight in fewer bits shrinks the model and speeds it up. **Quantiza
 
 ## Week 1 project: FlightGO
 
-✈️ [**FlightGO: flight search and booking platform**](https://github.com/sara692/FlightGO-Searching-and-Booking-Platform)
+✈️ [**FlightGO: flight search and booking platform**](https://github.com/sara692/AI-FDE-Forward_Deployed_Engineer/tree/main/AI%20FDE%20Week1-Become%20an%20AI%20Engineer/FlightGO-Searching-and-Booking-Platform)
 
 A bilingual (English and Arabic) website for searching flights and making **virtual** bookings. It is a demonstration, and no booking is sent to an airline.
 
