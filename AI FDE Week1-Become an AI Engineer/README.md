@@ -2,7 +2,7 @@
 
 Notes and project from Week 1 of the **AI FDE: The Forward Deployed Engineer & Agentic AI Architect** course.
 
-📒 [Full course notes on Notion](https://app.notion.com/p/AI-FDE-The-Forward-Deployed-Engineer-Agentic-AI-Architect-4246f6c2098380159d4df5abaea98e16)
+📒 [course notes on Notion](https://app.notion.com/p/AI-FDE-The-Forward-Deployed-Engineer-Agentic-AI-Architect-4246f6c2098380159d4df5abaea98e16)
 
 **Contents:** [LLMs and Agents](#day-2-frontier-llms-and-agents) · [Coding Agents](#day-3-coding-agents-and-adlc) · [Open-Source and Token Cost](#day-4-open-source-local-token-cost) · [Harness Engineering](#day-5-harness-engineering) · [Project](#week-1-project-flightgo)
 
