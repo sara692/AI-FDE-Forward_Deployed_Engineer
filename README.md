@@ -50,6 +50,18 @@ My notes and practice labs from a 3-week course on building, evaluating and depl
 | 4   | Agent Teams, Swarms, Fleet          | ⏳ Upcoming |
 | 5   | Self-Improvement, RSI               | ⏳ Upcoming |
 
+## What I've practiced in week 2 so far
+
+- Building agents with LangChain
+- Measuring agents with confusion matrices, precision, recall, kappa and cost of mistakes
+- Tracing and running experiments with Langfuse
+- Moving business logic from prompts into Python tools
+- Long-term memory with Qdrant, using Agentic RAG over MCP
+
+[**Practice project: clinic pre-approval**](https://github.com/sara692/AI-FDE-Forward_Deployed_Engineer/blob/main/AI%20FDE%20Week2-Become%20an%20AI%20Architect/Week2Day1-2-clinic_lab_practice.ipynb)
+
+A project with made-up data: an agent approves, denies or refers requests for medical treatment. It applies the Week 2 concepts in Google Colab.
+
 ### Week 3: Become an AI FDE ⏳
 
 | Day | Topic                                     |
@@ -59,18 +71,6 @@ My notes and practice labs from a 3-week course on building, evaluating and depl
 | 3   | Enterprise Context Layer and Integrations |
 | 4   | Production Deployment                     |
 | 5   | Capstone                                  |
-
-## What I've practiced so far
-
-- Building agents with LangChain
-- Measuring agents with confusion matrices, precision, recall, kappa and cost of mistakes
-- Tracing and running experiments with Langfuse
-- Moving business logic from prompts into Python tools
-- Long-term memory with Qdrant, using Agentic RAG over MCP
-
-## Practice project: clinic pre-approval
-
-A project with made-up data: an agent approves, denies or refers requests for medical treatment. It applies the Week 2 concepts in Google Colab.
 
 ## Tools
 
