@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Lab data
+qdrant_data/
+mcp.log
+
+# Node
+node_modules/
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
